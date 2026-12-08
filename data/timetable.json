@@ -1,0 +1,970 @@
+[
+  {
+    "day": 0,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "DSAI 427",
+    "room": "G007-C",
+    "students": 17,
+    "historical_staff": [
+      "P39"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 100",
+    "room": "G008-C",
+    "students": 14,
+    "historical_staff": [
+      "P38"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "12:15",
+    "end": "13:15",
+    "course": "SW 401",
+    "room": "G008-B",
+    "students": 30,
+    "historical_staff": [
+      "P01",
+      "P04"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "DSAI 203",
+    "room": "G006-B",
+    "students": 150,
+    "historical_staff": [
+      "P01",
+      "P02",
+      "P05",
+      "P06",
+      "P14",
+      "P16",
+      "P18",
+      "P24",
+      "P10",
+      "P39"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "DSAI 203",
+    "room": "G011-B",
+    "students": 150,
+    "historical_staff": [
+      "P04",
+      "P08",
+      "P11",
+      "P22",
+      "P25",
+      "P29",
+      "P35",
+      "P40",
+      "P37",
+      "P38"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "DSAI 203",
+    "room": "G035-B",
+    "students": 39,
+    "historical_staff": [
+      "P21",
+      "P27"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "ITNS 404",
+    "room": "G008-C",
+    "students": 11,
+    "historical_staff": [
+      "P23"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "DSAI 413",
+    "room": "G005-C",
+    "students": 31,
+    "historical_staff": [
+      "P05",
+      "P24"
+    ]
+  },
+  {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "IT 205",
+    "room": "G007-C",
+    "students": 27,
+    "historical_staff": [
+      "P10"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "DSAI 353",
+    "room": "G009-B",
+    "students": 30,
+    "historical_staff": [
+      "P21",
+      "P39"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "SWGCG 401",
+    "room": "F014-E",
+    "students": 7,
+    "historical_staff": [
+      "P10"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 301",
+    "room": "S006-F",
+    "students": 170,
+    "historical_staff": [
+      "P01",
+      "P08",
+      "P09",
+      "P22",
+      "P24",
+      "P26",
+      "P29",
+      "P33",
+      "P38",
+      "P27",
+      "P34"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 202",
+    "room": "F015-D",
+    "students": 49,
+    "historical_staff": [
+      "P09",
+      "P18"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "SWHCI 301",
+    "room": "F012-E",
+    "students": 3,
+    "historical_staff": [
+      "P28"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 202",
+    "room": "F013-E",
+    "students": 24,
+    "historical_staff": [
+      "P19",
+      "P22"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 202",
+    "room": "F005-F",
+    "students": 297,
+    "historical_staff": [
+      "P04",
+      "P06",
+      "P16",
+      "P21",
+      "P23",
+      "P26",
+      "P31",
+      "P32",
+      "P36",
+      "P39",
+      "P40"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 101 / CSAI 111",
+    "room": "G006-B",
+    "students": 134,
+    "historical_staff": [
+      "P01",
+      "P02",
+      "P20",
+      "P27",
+      "P34"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 101 / CSAI 111",
+    "room": "G011-B",
+    "students": 134,
+    "historical_staff": [
+      "P05",
+      "P15",
+      "P17",
+      "P30",
+      "P38"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 101 / CSAI 111",
+    "room": "G019-B",
+    "students": 134,
+    "historical_staff": [
+      "P03",
+      "P10",
+      "P12",
+      "P13",
+      "P24"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 101 / CSAI 111",
+    "room": "G025-B",
+    "students": 138,
+    "historical_staff": [
+      "P07",
+      "P14",
+      "P29",
+      "P33",
+      "P35",
+      "P37"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 202",
+    "room": "G033-B",
+    "students": 84,
+    "historical_staff": [
+      "P08",
+      "P11",
+      "P25"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "CSAI 302",
+    "room": "G011-B",
+    "students": 49,
+    "historical_staff": [
+      "P13",
+      "P20",
+      "P39"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "DSAI 406",
+    "room": "G008-C",
+    "students": 14,
+    "historical_staff": [
+      "P12"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "SWAPD 301",
+    "room": "F015-D",
+    "students": 44,
+    "historical_staff": [
+      "P02",
+      "P06"
+    ]
+  },
+  {
+    "day": 1,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "SWHCI 352",
+    "room": "F014-E",
+    "students": 8,
+    "historical_staff": [
+      "P20"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "DSAI 402",
+    "room": "G025-B",
+    "students": 96,
+    "historical_staff": [
+      "P11",
+      "P25",
+      "P28",
+      "P32",
+      "P37",
+      "P30"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "IT 411",
+    "room": "G007-C",
+    "students": 11,
+    "historical_staff": [
+      "P23"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "09:45",
+    "end": "10:45",
+    "course": "DSAI 308",
+    "room": "G011-B",
+    "students": 87,
+    "historical_staff": [
+      "P28",
+      "P30",
+      "P32",
+      "P37",
+      "P25"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 253",
+    "room": "G005-C",
+    "students": 34,
+    "historical_staff": [
+      "P28",
+      "P32"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "ITNS 301",
+    "room": "F012-E",
+    "students": 3,
+    "historical_staff": [
+      "P32"
+    ]
+  },
+  {
+    "day": 2,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "SWGCG 301",
+    "room": "G007-C",
+    "students": 10,
+    "historical_staff": [
+      "P11"
+    ]
+  },
+  {
+    "day": 3,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "SWHCI 401",
+    "room": "F012-E",
+    "students": 2,
+    "historical_staff": [
+      "P36"
+    ]
+  },
+  {
+    "day": 3,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "SW 403",
+    "room": "G008-C",
+    "students": 8,
+    "historical_staff": [
+      "P35"
+    ]
+  },
+  {
+    "day": 3,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "IT 402",
+    "room": "F012-E",
+    "students": 6,
+    "historical_staff": [
+      "P36"
+    ]
+  },
+  {
+    "day": 3,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "SWAPD 451",
+    "room": "G007-C",
+    "students": 19,
+    "historical_staff": [
+      "P35"
+    ]
+  },
+  {
+    "day": 3,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "IT 308",
+    "room": "G008-C",
+    "students": 4,
+    "historical_staff": [
+      "P36"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 252",
+    "room": "G006-B",
+    "students": 131,
+    "historical_staff": [
+      "P01",
+      "P03",
+      "P05",
+      "P12",
+      "P15",
+      "P22",
+      "P40",
+      "P19",
+      "P20"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 252",
+    "room": "G011-B",
+    "students": 131,
+    "historical_staff": [
+      "P13",
+      "P14",
+      "P24",
+      "P27",
+      "P32",
+      "P34",
+      "P37",
+      "P02",
+      "P18"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 252",
+    "room": "G019-B",
+    "students": 131,
+    "historical_staff": [
+      "P06",
+      "P07",
+      "P16",
+      "P21",
+      "P25",
+      "P29",
+      "P35",
+      "P30",
+      "P31"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 252",
+    "room": "G025-B",
+    "students": 135,
+    "historical_staff": [
+      "P04",
+      "P09",
+      "P10",
+      "P17",
+      "P26",
+      "P36",
+      "P38",
+      "P11",
+      "P39"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "ITNS 403",
+    "room": "G007-C",
+    "students": 11,
+    "historical_staff": [
+      "P33"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "DSAI 403",
+    "room": "G006-B",
+    "students": 91,
+    "historical_staff": [
+      "P02",
+      "P09",
+      "P15",
+      "P19",
+      "P29",
+      "P01"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "SW 252",
+    "room": "G011-B",
+    "students": 66,
+    "historical_staff": [
+      "P05",
+      "P06",
+      "P17"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "SWAPD 402",
+    "room": "F012-E",
+    "students": 22,
+    "historical_staff": [
+      "P02"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "DSAI 104",
+    "room": "G004-C",
+    "students": 26,
+    "historical_staff": [
+      "P12"
+    ]
+  },
+  {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "CSAI 203",
+    "room": "F005-F",
+    "students": 269,
+    "historical_staff": [
+      "P04",
+      "P06",
+      "P07",
+      "P11",
+      "P14",
+      "P16",
+      "P17",
+      "P18",
+      "P25",
+      "P27",
+      "P29",
+      "P30",
+      "P40",
+      "P03",
+      "P13",
+      "P15",
+      "P19",
+      "P24",
+      "P36"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "SWGCG 402",
+    "room": "G008-C",
+    "students": 6,
+    "historical_staff": [
+      "P33"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "09:45",
+    "end": "10:45",
+    "course": "SW 301",
+    "room": "G019-B",
+    "students": 65,
+    "historical_staff": [
+      "P19",
+      "P20",
+      "P40",
+      "P08"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "12:15",
+    "end": "13:15",
+    "course": "DSAI 456",
+    "room": "G006-B",
+    "students": 96,
+    "historical_staff": [
+      "P07",
+      "P17",
+      "P23",
+      "P26",
+      "P33",
+      "P20"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 201",
+    "room": "G006-B",
+    "students": 144,
+    "historical_staff": [
+      "P08",
+      "P10",
+      "P12",
+      "P13",
+      "P18",
+      "P22",
+      "P31",
+      "P16",
+      "P28"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 201",
+    "room": "G008-B",
+    "students": 28,
+    "historical_staff": [
+      "P23",
+      "P27"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 201",
+    "room": "G011-B",
+    "students": 143,
+    "historical_staff": [
+      "P03",
+      "P05",
+      "P09",
+      "P17",
+      "P21",
+      "P30",
+      "P38",
+      "P29",
+      "P40"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "13:30",
+    "end": "14:30",
+    "course": "CSAI 201",
+    "room": "G019-B",
+    "students": 143,
+    "historical_staff": [
+      "P07",
+      "P14",
+      "P15",
+      "P19",
+      "P20",
+      "P26",
+      "P34",
+      "P33",
+      "P36"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "SWHCI 402",
+    "room": "F013-E",
+    "students": 2,
+    "historical_staff": [
+      "P31"
+    ]
+  },
+  {
+    "day": 5,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "CSAI 251",
+    "room": "G036-B",
+    "students": 36,
+    "historical_staff": [
+      "P13",
+      "P33"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 205",
+    "room": "G006-B",
+    "students": 122,
+    "historical_staff": [
+      "P04",
+      "P09",
+      "P16",
+      "P21",
+      "P30",
+      "P31",
+      "P05",
+      "P35"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 205",
+    "room": "G011-B",
+    "students": 122,
+    "historical_staff": [
+      "P01",
+      "P08",
+      "P15",
+      "P18",
+      "P34",
+      "P39",
+      "P13",
+      "P25"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "CSAI 205",
+    "room": "G019-B",
+    "students": 122,
+    "historical_staff": [
+      "P03",
+      "P10",
+      "P12",
+      "P14",
+      "P19",
+      "P38",
+      "P17",
+      "P22"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "08:30",
+    "end": "09:30",
+    "course": "SWAPD 401",
+    "room": "G008-C",
+    "students": 25,
+    "historical_staff": [
+      "P23"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 102 / CSAI 112",
+    "room": "G006-B",
+    "students": 132,
+    "historical_staff": [
+      "P03",
+      "P08",
+      "P16",
+      "P22",
+      "P27",
+      "P34",
+      "P38",
+      "P07",
+      "P17"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 102 / CSAI 112",
+    "room": "G011-B",
+    "students": 131,
+    "historical_staff": [
+      "P01",
+      "P02",
+      "P05",
+      "P11",
+      "P30",
+      "P37",
+      "P39",
+      "P04",
+      "P21"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 102 / CSAI 112",
+    "room": "G019-B",
+    "students": 131,
+    "historical_staff": [
+      "P13",
+      "P14",
+      "P20",
+      "P23",
+      "P24",
+      "P25",
+      "P09",
+      "P32"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "CSAI 102 / CSAI 112",
+    "room": "G025-B",
+    "students": 136,
+    "historical_staff": [
+      "P15",
+      "P19",
+      "P28",
+      "P33",
+      "P35",
+      "P36",
+      "P06",
+      "P26"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "11:00",
+    "end": "12:00",
+    "course": "SW 402",
+    "room": "G033-B",
+    "students": 89,
+    "historical_staff": [
+      "P10",
+      "P18",
+      "P31",
+      "P40",
+      "P12"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "DSAI 307",
+    "room": "G025-B",
+    "students": 117,
+    "historical_staff": [
+      "P03",
+      "P26",
+      "P28",
+      "P34",
+      "P35",
+      "P40",
+      "P23"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "14:45",
+    "end": "15:45",
+    "course": "ITNS 406",
+    "room": "G008-C",
+    "students": 10,
+    "historical_staff": [
+      "P06"
+    ]
+  },
+  {
+    "day": 6,
+    "start": "16:00",
+    "end": "17:00",
+    "course": "SW 302",
+    "room": "G006-B",
+    "students": 68,
+    "historical_staff": [
+      "P07",
+      "P31",
+      "P37",
+      "P14"
+    ]
+  }
+]

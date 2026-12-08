@@ -1,0 +1,20 @@
+Metric,Value
+Ta Conflicts,0
+Overcrowding,0
+Room Conflicts,0
+Unavailable Staff,0
+Student Overlaps,0
+Daily Limit Excess,0
+Seats Filled,4949
+Seats Required,4949
+Seating Shortfall,0
+Duties Filled,192
+Duties Required,193
+Supervision Shortfall,1
+Completion,99.98
+Workload Sd,0.4
+Reward,4761.2
+State Coverage,66.06
+Saved Model Episode,10
+Learned States,26
+Execution Time (Seconds),0.72
